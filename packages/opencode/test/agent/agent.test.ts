@@ -278,11 +278,11 @@ it.instance(
             bash: {
               "rm -rf *": "deny",
             },
+            },
           },
         },
       },
     },
-  },
 )
 
 it.instance(
